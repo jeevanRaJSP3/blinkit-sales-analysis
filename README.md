@@ -22,11 +22,6 @@ Microsoft Power BI, Power Query, DAX, Microsoft Excel.
 - Identified Supermarket Type 1 as the top-performing outlet type, contributing about 66% of total sales.
 - Found Fruits and Vegetables as the top-selling category (about 15% of sales) and Tier 3 cities as the highest-contributing location tier (about 39%).
 
-## DASHBOARD PREVIEW
-
-![Dashboard Overview](Screenshots/page1-overview.png)
-
-![Dashboard Page 2](Screenshots/page2.png)
 
 ## PROJECT FILE LINK
 
