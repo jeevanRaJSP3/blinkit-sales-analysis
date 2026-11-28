@@ -30,4 +30,4 @@ Microsoft Power BI, Power Query, DAX, Microsoft Excel.
 
 ## PROJECT FILE LINK
 
-Power BI Service: [View Interactive Dashboard](PASTE-YOUR-POWER-BI-LINK-HERE)
+Power BI Service: [View Interactive Dashboard](https://app.powerbi.com/groups/me/reports/17c3c8bc-33cc-4549-86d8-60833468aba2?ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f&pbi_source=linkShare)
